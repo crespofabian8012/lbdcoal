@@ -1,0 +1,15 @@
+__pycache__/
+*.py[cod]
+*.egg-info/
+build/
+dist/
+.pytest_cache/
+.venv/
+venv/
+.DS_Store
+# analysis outputs
+*.raxml.*
+*_smc2.csv
+*_snyder.json
+*.log
+*.trees
