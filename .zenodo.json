@@ -1,0 +1,11 @@
+{
+  "upload_type": "software",
+  "title": "lbdcoal: Bayesian inference of the Limit Birth-Death coalescent from single-cell sequencing data",
+  "creators": [{"name": "Crespo, Fausto F.", "affiliation": "Independent Researcher", "orcid": "0000-0002-4677-5472"}],
+  "license": "MIT",
+  "keywords": ["coalescent", "phylodynamics", "single-cell sequencing", "cancer evolution", "Bayesian inference"],
+  "related_identifiers": [
+    {"identifier": "10.5281/zenodo.25571287", "relation": "isSupplementTo", "resource_type": "publication-preprint"},
+    {"identifier": "10.1016/j.tpb.2021.09.003", "relation": "references", "resource_type": "publication-article"}
+  ]
+}
